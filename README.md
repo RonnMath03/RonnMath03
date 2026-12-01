@@ -2,11 +2,11 @@
 
 **CS & Business Systems graduate (RSET, 2026)** working where tech and business meet: AI/ML, data and product.
 
-- 🚀 Former **Operations Head at Wizex**, where we took Wizechat, a WhatsApp automation SaaS for small businesses, from architecture to live customers in 4 months (16 active clients, ₹11.7 lakh ARR). Details on [LinkedIn](https://linkedin.com/in/ronnmathewsino)
+- 🚀 Former **Operations Head, WizeX at BigBytes**: led wizechat, a WhatsApp automation SaaS for small businesses, from architecture to live customers in 4 months, alongside wizeflow and salescamp (16 active clients, ₹11.7 lakh ARR across WizeX). Details on [LinkedIn](https://linkedin.com/in/ronnmathewsino)
 - 🎧 Former **Research Intern at IIT Mandi**, working on keeping sound-recognition models accurate across different recording devices
 - 🏅 **MeitY IndiaAI Fellow** (₹1 lakh research grant) · 2 papers on IEEE Xplore
 - 🧳 Co-founder of **TripAmigo**, a group-travel startup; built its production website ([tripamigo.in](https://www.tripamigo.in/))
-- 🛠️ Currently building a purchase and reorder app for a two-branch retail store on Microsoft SQL Server, developed AI-first with Claude Code
+- 🛠️ Currently building a purchase and reorder app for a two-branch retail store on Microsoft SQL Server, using Claude Code
 
 ---
 
@@ -25,17 +25,20 @@ Sound-recognition models lose accuracy when audio comes from a different phone o
 
 📄 [*State-of-the-Art Domain Adaptation in Deep Learning for Acoustic Scene Classification*](https://ieeexplore.ieee.org/abstract/document/11722993), ICTEST 2026 (IEEE Xplore)
 
-### 🌱 [Sustania](https://github.com/RonnMath03/Sustania): Smart Agriculture System
-IoT irrigation system with soil-moisture and temperature sensing (Arduino Nano), a React dashboard and a Random Forest classifier (91% accuracy on a semi-synthetic dataset). Team lead.
-📄 [*Sustania: A Digital Farming Ecosystem for Smart Agriculture*](https://ieeexplore.ieee.org/abstract/document/11168623), ACCTHPA 2025 (IEEE Xplore)
+### 🛡️ [Voice Scam Shield](https://github.com/Roshan-Sherry/voice-scam-detector): Scam-Call Detector
+Built at the Hack-Nation Global AI Hackathon (2025). I built the backend, a FastAPI service combining voice-activity detection, Whisper transcription, AASIST-L voice-deepfake detection and scam-phrase rules into one risk score (Safe / Suspicious / Scam). Frontend and mobile app by Roshan Sherry.
+`Python` `FastAPI` `Whisper` `AASIST-L`
 
 ### 🥗 [FoodFit](https://github.com/RonnMath03/FoodFit): Responsible Consumption Platform
-Built in 36 hours at Hacksus'25 (UN SDG 12) as team lead. Personalised portion recommendations, waste forecasts and meal suggestions to encourage sustainable eating.
+Built in 24 hours at Hacksus'25 (UN SDG 12) as team lead. Personalised portion recommendations, waste forecasts and meal suggestions to encourage sustainable eating.
 `React` `TypeScript` `Flask` `scikit-learn` `XGBoost`
 
 ### 🧳 [TripAmigo](https://github.com/RonnMath03/TripAmigo): Group-Travel Startup
 Co-founded TripAmigo and built its production website, which is deployed live at [tripamigo.in](https://www.tripamigo.in/) from this repo (design done collaboratively).
 `React` `TypeScript` `Tailwind CSS` `Vite`
+
+### 🌱 [Sustania](https://github.com/RonnMath03/Sustania): Smart Agriculture System
+IoT irrigation system with Arduino sensing, a React dashboard and a Random Forest model. Team lead. 📄 [ACCTHPA 2025](https://ieeexplore.ieee.org/abstract/document/11168623) (IEEE Xplore)
 
 ---
 
@@ -45,7 +48,7 @@ Co-founded TripAmigo and built its production website, which is deployed live at
 
 **ML & AI:** PyTorch · scikit-learn · LLM integrations · domain adaptation · audio ML
 
-**Web & cloud:** React · Node.js · Flask · REST APIs · Cloudflare · DigitalOcean
+**Web & cloud:** React · Node.js · Flask · FastAPI · REST APIs · WhatsApp Business API · Google Apps Script · Cloudflare · DigitalOcean
 
 **AI-augmented development:** Claude Code · Antigravity · Gemini
 
