@@ -2,6 +2,8 @@
 
 **CS & Business Systems graduate (RSET, 2026)** working where tech and business meet: AI/ML, data and product.
 
+🌐 **Portfolio:** [ronnmath03.github.io](https://ronnmath03.github.io)
+
 - 🚀 Former **Operations Head, WizeX at BigBytes**: led wizechat, a WhatsApp automation SaaS for small businesses, from architecture to live customers in 4 months, alongside wizeflow and salescamp (16 active clients, ₹11.7 lakh ARR across WizeX). Details on [LinkedIn](https://linkedin.com/in/ronnmathewsino)
 - 🎧 Former **Research Intern at IIT Mandi**, working on keeping sound-recognition models accurate across different recording devices
 - 🏅 **MeitY IndiaAI Fellow** (₹1 lakh research grant) · 2 papers on IEEE Xplore
@@ -56,5 +58,6 @@ IoT irrigation system with Arduino sensing, a React dashboard and a Random Fores
 
 ## 📫 Connect
 
+[![Portfolio](https://img.shields.io/badge/Portfolio-ronnmath03.github.io-F59E0B?style=for-the-badge&logo=astro&logoColor=white)](https://ronnmath03.github.io)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-ronnmathewsino-0A66C2?style=for-the-badge&logo=linkedin)](https://linkedin.com/in/ronnmathewsino)
 [![Email](https://img.shields.io/badge/Email-ronnmathewsino%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ronnmathewsino@gmail.com)
